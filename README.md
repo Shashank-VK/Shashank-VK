@@ -46,3 +46,10 @@ Shipped in public, tests in the suite, no private claims nobody can check. Each 
 **Experience:** Backend/API internship at JB Arrow Star (SCIM 2.0, OAuth 2.0, REST).
 
 📫 shashankvkaramudi51@gmail.com · [LinkedIn](https://www.linkedin.com/in/shashankareddy-karamudi)
+
+## Muse AI referral code
+
+Joining Muse? Redeem **`SYKT64`** in Settings within 48 hours of joining to get **1 billion free Muse tokens** under the offer shown on the invite screen. Backup code: **`230HAS`**. Full guide: [How to get 1 billion Muse tokens for free](https://shashank-vk.github.io/muse-setup-guide/)
+
+*Disclosure: these are my personal referral codes; I also receive the reward if you redeem one.*
+
